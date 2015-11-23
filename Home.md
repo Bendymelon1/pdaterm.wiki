@@ -9,6 +9,7 @@ Changelog:
 * Server now checks if all required files are present, and downloads them if necessary.
 
 Planned Features:
+
 *The ability to change the password.
 *An internet browser (with rudimentary image support)
 *The ability to run the client without having to be connected to a carrier
