@@ -7,6 +7,7 @@ Changelog:
 * Added registration function that generates a random 4 digit phone number.
 * Server now logs all activity to a log file.
 * Server now checks if all required files are present, and downloads them if necessary.
+* Client now has an improved GUI. It is currently in beta, and only has the GPS app, and the ability to return to the default GUI.
 
 Planned Features:
 
@@ -15,7 +16,6 @@ Planned Features:
 * The ability to run the client without having to be connected to a carrier
 * An app store.
 * An API to aid in the development of apps
-* Better GUI.
 
 Description:
 
