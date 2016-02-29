@@ -1,6 +1,7 @@
 When creating plugins/apps for PDATerm, some guidelines must be followed.
 
 Below is an example *.conf file for the plugin pdaterm.pda:
+'''lua
     conflen=10
     progname=PDATerm Example Plugin
     progfile=pdaterm.pda
@@ -20,3 +21,4 @@ Below is an example *.conf file for the plugin pdaterm.pda:
     #A program may also auto-generate a config file.
     #When referring to colours, use either the colors api format, or the colors number.
     #The config file should not be more than the line count specified in conflen. (Maximum is 10.)
+'''
