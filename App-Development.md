@@ -3,7 +3,7 @@ When creating plugins/apps for PDATerm, some guidelines must be followed.
 Below is an example *.conf file for the plugin pdaterm.pda:
 ```lua
 conflen=10
-progname=PDATerm Example Plugin
+progname=Example
 progfile=pdaterm.pda
 customicon=no
 #customiconpath=
