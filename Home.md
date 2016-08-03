@@ -1,13 +1,9 @@
 Welcome to the PDATerm Wiki!
 
-Current Version of PDATerm: v0.2
+Current Version of PDATerm: v0.3
 
 Changelog: 
-* Client now knows its plan's details
-* Added registration function that generates a random 4 digit phone number.
-* Server now logs all activity to a log file.
-* Server now checks if all required files are present, and downloads them if necessary.
-* Client now has an improved GUI. It is currently in beta, and only has the GPS app, and the ability to return to the default GUI.
+* Started working on a modular GUI. The rendering engine is partially complete.
 
 Planned Features:
 
